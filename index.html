@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>As Senhas Mais Absurdas do Mundo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-user-shield"></i>
+            <span>Absurd<span>Passwords</span></span>
+        </div>
+        <p class="subtitle">O guia definitivo do que NUNCA fazer na sua segurança digital.</p>
+    </header>
+
+    <main>
+        <section class="simulator-section">
+            <h2><i class="fa-solid fa-terminal"></i> Simulador de Senha Absurda</h2>
+            <p>Descubra se a sua senha é digna de um prémio de pior escolha do ano.</p>
+            
+            <div class="card simulator-card">
+                <div class="input-group">
+                    <input type="text" id="password-input" placeholder="Digite uma senha para testar..." autocomplete="off">
+                    <button id="clear-btn"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                
+                <div id="result-box" class="result-box hidden">
+                    <div class="result-header">
+                        <span id="result-badge" class="badge">Nível</span>
+                        <h3 id="result-title">Título do Resultado</h3>
+                    </div>
+                    <p id="result-desc">Mensagem bem-humorada sobre a senha.</p>
+                    <div class="tip-box">
+                        <strong><i class="fa-solid fa-lightbulb"></i> Dica de Segurança:</strong>
+                        <span id="result-tip">Dica útil aqui.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ranking-section">
+            <h2><i class="fa-solid fa-ranking-star"></i> O Hall da Fama do Absurdo</h2>
+            <p>As 10 senhas mais utilizadas no mundo que facilitam a vida de qualquer hacker.</p>
+            
+            <div id="passwords-grid" class="passwords-grid">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Absurd Passwords. Feito com <i class="fa-solid fa-heart" style="color: var(--accent-red);"></i> para fins estritamente educativos (e humorísticos).</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
